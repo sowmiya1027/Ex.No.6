@@ -47,7 +47,18 @@ Requirements:
 ## AI-generated code:
 
 ```
-marks = [85, 90, 78, 88, 95]total = sum(marks)average = total / len(marks)if average >= 90:    grade = "A"elif average >= 75:    grade = "B"elif average >= 50:    grade = "C"else:    grade = "Fail"print("Total Marks:", total)print("Average:", average)print("Grade:", grade)
+marks = [85, 90, 78, 88, 95]
+total = sum(marks)
+average = total / len(marks)
+if average >= 90:
+    grade = "A"
+elif average >= 75:
+    grade = "B"
+elif average >= 50:
+    grade = "C"
+else:
+    grade = "Fail"
+print("Total Marks:", total)print("Average:", average)print("Grade:", grade)
 ```
 
 **Output:**
@@ -225,7 +236,17 @@ Include exception handling and explain how API integration works.
 ## Python code:
 
 ```
-import requestsurl = "https://jsonplaceholder.typicode.com/users"try:    response = requests.get(url, timeout=10)    response.raise_for_status()    data = response.json()    for user in data[:5]:        print("Name:", user["name"])        print("Email:", user["email"])        print()except requests.exceptions.RequestException as e:    print("API Error:", e)
+import request
+surl = "https://jsonplaceholder.typicode.com/users"
+try:
+    response = requests.get(url, timeout=10)
+    response.raise_for_status()
+    data = response.json()
+    for user in data[:5]:
+       print("Name:", user["name"])
+       print("Email:", user["email"])
+       print()except requests.exceptions.RequestException as e:
+print("API Error:", e)
 ```
 
 ## Output (example):
