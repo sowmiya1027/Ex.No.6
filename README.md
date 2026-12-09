@@ -9,21 +9,11 @@ To write and implement Python code that integrates with multiple AI tools to aut
 - ChatGpt
 - Gemini
 
-
-# Conclusion:
-
-
-# Result: The corresponding Prompt is executed successfully.
-I'll give you a complete, corrected practical record format for **AI-Assisted Programming and Debugging**, using a different programming problem instead of finding the largest element.
-
-
 # Objective
 
-To learn how to use multiple Artificial Intelligence (AI) tools for programming tasks such as code generation, API integration, debugging, optimisation, and testing.
-
-The objective is to design effective prompts to generate programs in Python, C, and Java, identify logical and runtime errors, improve code efficiency, analyse time and space complexity, and generate unit test cases.
-
-Additionally, this exercise aims to compare manually written code with AI-generated code based on correctness, readability, efficiency, reliability, and maintainability.
+- To learn how to use multiple Artificial Intelligence (AI) tools for programming tasks such as code generation, API integration, debugging, optimisation, and testing.
+- The objective is to design effective prompts to generate programs in Python, C, and Java, identify logical and runtime errors, improve code efficiency, analyse time and space complexity, and generate unit test cases.
+- Additionally, this exercise aims to compare manually written code with AI-generated code based on correctness, readability, efficiency, reliability, and maintainability.
 
 
 # Problem Statement:
