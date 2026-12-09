@@ -435,7 +435,54 @@ Provide the expected results and a Python unittest program.
 ## Python unit testing program:
 
 ```
-import unittest        grade = "B"    elif average >= 50:        grade = "C"    else:        grade = "Fail"    return total, average, gradeclass TestStudentMarks(unittest.TestCase):    def test_normal(self):        self.assertEqual(            calculate_grade([85, 90, 78, 88, 95]),            (436, 87.2, "B")        )    def test_zero(self):        self.assertEqual(            calculate_grade([0, 0, 0, 0, 0]),            (0, 0.0, "Fail")        )    def test_full_marks(self):        self.assertEqual(            calculate_grade([100, 100, 100, 100, 100]),            (500, 100.0, "A")        )    def test_invalid_marks(self):        with self.assertRaises(ValueError):            calculate_grade([110, 80, 70, 60, 90])    def test_negative_marks(self):        with self.assertRaises(ValueError):            calculate_grade([-10, 80, 70, 60, 90])    def test_fractional_average(self):        self.assertEqual(            calculate_grade([81, 82, 83, 84, 86]),            (416, 83.2, "B")        )if __name__ == "__main__":    unittest.main()
+import unittest
+def calculate_grade(marks):
+    if len(marks) != 5:
+        raise ValueError("Enter exactly five marks")
+    if any(mark < 0 or mark > 100 for mark in marks):
+        raise ValueError("Marks must be between 0 and 100")
+    total = sum(marks)
+    average = total / 5
+
+    if average >= 90:
+        grade = "A"
+    elif average >= 75:
+        grade = "B"
+    elif average >= 50:
+        grade = "C"
+    else:
+        grade = "Fail"
+    return total, average, grade
+
+class TestStudentMarks(unittest.TestCase):
+    def test_normal(self):
+        self.assertEqual(
+            calculate_grade([85, 90, 78, 88, 95]),
+            (436, 87.2, "B")
+        )
+    def test_zero(self):
+        self.assertEqual(
+            calculate_grade([0, 0, 0, 0, 0]),
+            (0, 0.0, "Fail")
+        )
+    def test_full_marks(self):
+        self.assertEqual(
+            calculate_grade([100, 100, 100, 100, 100]),
+            (500, 100.0, "A")
+        )
+    def test_invalid_marks(self):
+        with self.assertRaises(ValueError):
+            calculate_grade([110, 80, 70, 60, 90])
+    def test_negative_marks(self):
+        with self.assertRaises(ValueError):
+            calculate_grade([-10, 80, 70, 60, 90])
+    def test_fractional_average(self):
+        self.assertEqual(
+            calculate_grade([81, 82, 83, 84, 86]),
+            (416, 83.2, "B")
+        )
+if __name__ == "__main__":
+    unittest.main()
 ```
 
 ## Expected output:
